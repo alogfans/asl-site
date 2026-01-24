@@ -5,7 +5,7 @@ menu: { main: { weight: 20 } }
 ---
 
 <p style="text-align: center;">
-  <img src="/asl-logo.jpg" alt="ASL Logo" style="height:150px;">
+  <img src="/asl-logo.png" alt="ASL Logo" style="height:150px;">
 </p>
 
 
