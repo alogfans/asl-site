@@ -104,10 +104,10 @@ params:
   url_latest_version: https://libfeng.com
 
   # Repository configuration (URLs for in-page links to opening issues and suggesting changes)
-  github_repo: https://github.com/kvcache-ai/mooncake
+  github_repo: https://github.com/alogfans/asl-site
 
   # An optional link to a related project repo. For example, the sibling repository where your product code lives.
-  github_project_repo: https://github.com/kvcache-ai/mooncake
+  github_project_repo: https://github.com/alogfans/asl-site
 
   # Specify a value here if your content directory is not in your repo's root directory
   # github_subdir: ""
@@ -154,11 +154,11 @@ params:
       # The responses that the user sees after clicking "yes" (the page was helpful) or "no" (the page was not helpful).
       'yes': >-
         Glad to hear it! Please <a
-        href="https://github.com/kvcache-ai/mooncake/issues/new">tell us how we
+        href="https://github.com/alogfans/asl-site/issues/new">tell us how we
         can improve</a>.
       'no': >-
         Sorry to hear that. Please <a
-        href="https://github.com/kvcache-ai/mooncake/issues/new">tell us how we
+        href="https://github.com/alogfans/asl-site/issues/new">tell us how we
         can improve</a>.
 
     # Adds a reading time to the top of each doc.
