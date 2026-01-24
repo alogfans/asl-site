@@ -1,5 +1,5 @@
 baseURL: https://libfeng.com
-title: Frontier Storage Lab
+title: AI Storage Lab
 
 # cSpell:ignore goldmark github hugo readingtime docsy subdir lastmod pygments linenos catmullrom norsk gu
 
@@ -46,9 +46,9 @@ imaging:
 languages:
   en:
     languageName: English
-    title: FSL
+    title: ASL
     params:
-      description: Frontier Storage Lab
+      description: AI Storage Lab
   # cSpell:disable
   # cSpell:enable
 
@@ -127,7 +127,7 @@ params:
 
   copyright:
     authors:
-      FSL | [京ICP备2023021425号-1](https://beian.miit.gov.cn/) | [京公网安备11010802042943号](http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802042943)
+      ASL | [京ICP备2023021425号-1](https://beian.miit.gov.cn/) | [京公网安备11010802042943号](http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802042943)
     from_year: 2024
 
   # User interface configuration
